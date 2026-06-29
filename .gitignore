@@ -1,0 +1,9 @@
+# Python System Files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller Build Files
+build/
+dist/
+*.spec
